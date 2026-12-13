@@ -7,7 +7,9 @@ it. Set ENTRY_OUTPUT to write elsewhere when testing locally.
 
 The excuse is specific and absurd rather than generic: a goldfish that
 fakes its death, again, and a narrator who stayed for the sequel. One
-joke, understood in two seconds, delivered without winking.
+joke, understood in two seconds, delivered without winking. "Again"
+does the heavy lifting: it implies a history nobody asked about, and
+"the sequel" treats a pet's fake death as a film franchise.
 """
 
 import os
